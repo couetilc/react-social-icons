@@ -240,7 +240,7 @@ assert.ok(network_names instanceof Set)
 ### `uri_regex`
 
 A regex for urls that will match any social network domain names that are
-registered. (this will not match `mailto:` links or return the default network,
+registered. (this will not match `mailto:` or `nano:` links or return the default network,
 use `networkFor` instead)
 
 ```js
@@ -342,6 +342,15 @@ Specify the network prop of the social network icon you want to render. For exam
 <SocialIcon network="mastodon" url="https://techhub.social/" />
 // or
 <SocialIcon network="misskey" url="https://misskey-hub.net" />
+```
+
+### How do I render a Nano (XNO) tip or payment link?
+
+Pass a `nano:` payment URI as the `url`. It renders the Nano icon and opens the
+visitor's Nano wallet:
+
+```js
+<SocialIcon url="nano:nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3" />
 ```
 
 Federated/decentralized social networks can have instances or user accounts

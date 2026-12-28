@@ -19,6 +19,14 @@ describe('networkFor', () => {
     expect(networkFor('mailto:doe@example.com')).toEqual('mailto')
   })
 
+  it("nano: payment URIs return the 'nano' network", ({ expect }) => {
+    expect(
+      networkFor(
+        'nano:nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3?amount=1000000000000000000000000000000',
+      ),
+    ).toEqual('nano')
+  })
+
   it('getNetworks is an array of non zero length', ({ expect }) => {
     expect(getNetworks().length).toBeGreaterThan(0)
   })

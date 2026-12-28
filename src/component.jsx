@@ -70,6 +70,10 @@ export function networkFor(url) {
     return 'mailto'
   }
 
+  if (url.startsWith('nano:')) {
+    return 'nano'
+  }
+
   return url.match(uri_regex)?.[1] || default_key
 }
 
