@@ -21,6 +21,49 @@ h2 {
 }
 
 
+/* GitHub ribbon */
+.github-ribbon {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 144px;
+  height: 144px;
+  overflow: hidden;
+  pointer-events: none;
+}
+.github-ribbon a {
+  position: absolute;
+  top: 39px;
+  right: -48px;
+  width: 200px;
+  transform: rotate(45deg);
+  background: #555;
+  color: white;
+  font: bold 13px/26px Arial, sans-serif;
+  text-align: center;
+  text-decoration: none;
+  pointer-events: auto;
+}
+.github-ribbon a:hover, .github-ribbon a:focus {
+  background: #222;
+  text-decoration: underline;
+}
+@media (max-width: 1120px) {
+  .github-ribbon {
+    position: static;
+    width: auto;
+    height: auto;
+    text-align: right;
+  }
+  .github-ribbon a {
+    position: static;
+    display: inline-block;
+    width: auto;
+    padding: 0 12px;
+    transform: none;
+  }
+}
+
 /* code style */
 pre {
   max-width: 100%;
